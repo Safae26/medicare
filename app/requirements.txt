@@ -1,0 +1,15 @@
+scikit-learn
+pyjwt
+aiosqlite
+reflex==0.8.26
+flask-cors
+python-dotenv
+flask
+numpy<2.0.0
+joblib
+flask-jwt-extended
+pandas
+werkzeug
+scikit-surprise
+scikit-learn==1.6.1
+resend

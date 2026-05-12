@@ -1,0 +1,2 @@
+total_records,unique_diseases,age_range,mean_age,gender_split,risk_distribution,top_diseases
+349,116,19-90,46.3,"{'female': 176, 'male': 173}","{'Medium': 198, 'High': 90, 'Low': 61}","{'Asthma': 23, 'Stroke': 16, 'Osteoporosis': 14, 'Diabetes': 10, 'Migraine': 10}"
