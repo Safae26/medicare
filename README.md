@@ -291,26 +291,22 @@ curl -X POST http://localhost:8000/api/recommend/hybrid \
 ## 📊 Complete Pipeline
 
 ```mermaid
-graph TD
+flowchart TD
     A[User Signup/Login] --> B[JWT Authentication]
     B --> C[Disease Prediction]
     B --> D[Medicine Recommendation]
-    
     C --> E[ML Model Processing]
     E --> F[Disease Diagnosis]
     F --> G[Risk Assessment]
-    
     D --> H[Content-Based Filtering]
     D --> I[Collaborative Filtering]
     H --> J[TF-IDF Vectorization]
     I --> K[SVD Algorithm]
     J --> L[Cosine Similarity]
     K --> M[User-Item Matrix]
-    
     L --> N[Hybrid Recommendation]
     M --> N
     N --> O[Personalized Results]
-    
     G --> P[User Dashboard]
     O --> P
     P --> Q[Analytics & Reporting]
